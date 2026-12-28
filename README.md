@@ -11,6 +11,8 @@
 
 A chat agent built from scratch: the agent loop, model gateway, tracing, and evals behind Ask in [BloomWatch](https://bloomwatch.co), a site for finding newly funded startups and their open jobs. This repository is a command-line version of it, asking questions through the BloomWatch API.
 
+The story of how it was built, with the choices and dead ends: [the post](https://zacharyzager.com/thoughts/ask-bloomwatch/).
+
 It needs a paid BloomWatch account. There is no data and no sample data here.
 
 ```
